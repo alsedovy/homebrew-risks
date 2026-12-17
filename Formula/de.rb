@@ -1,7 +1,7 @@
 class De < Formula
   desc "Short description of de"
   homepage "https://gitlab.ozon.ru/alsedovy/de"
-  head "ssh://git@gitlab.ozon.ru/alsedovy/de.git", branch: "main"
+  head "https://gitlab.ozon.ru/alsedovy/de.git", branch: "main"
   license "MIT"
 
   deny_network_access!
