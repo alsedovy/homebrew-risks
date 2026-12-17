@@ -1,5 +1,5 @@
 class De < Formula
-  desc "Short description of DE"
+  desc "Short description of de"
   homepage "https://gitlab.ozon.ru/alsedovy/de"
   head "https://gitlab.ozon.ru/alsedovy/de.git", branch: "main"
   license "MIT"
