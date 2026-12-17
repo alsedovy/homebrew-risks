@@ -1,8 +1,10 @@
 class De < Formula
   desc "Short description of de"
   homepage "https://gitlab.ozon.ru/alsedovy/de"
-  head "https://gitlab.ozon.ru/alsedovy/de.git", branch: "main"
+  head "git@gitlab.ozon.ru:alsedovy/de.git", branch: "main"
   license "MIT"
+
+  deny_network_access!
 
   depends_on "go" => :build
 
