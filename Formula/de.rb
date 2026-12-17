@@ -1,7 +1,7 @@
 class De < Formula
-  desc "Short description of de"
-  homepage "https://github.com/alsedovy/de"
-  head "https://github.com/alsedovy/de.git", branch: "main"
+  desc "Short description of DE"
+  homepage "https://gitlab.ozon.ru/alsedovy/de"
+  head "https://gitlab.ozon.ru/alsedovy/de.git", branch: "main"
   license "MIT"
 
   depends_on "go" => :build
