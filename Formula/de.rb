@@ -1,7 +1,7 @@
 class De < Formula
-  desc "Short description of de"
+  desc "Удобный набор инструментов для DE"
   homepage "https://gitlab.ozon.ru/alsedovy/de"
-  head "https://gitlab.ozon.ru/alsedovy/de.git", branch: "main"
+  head "https://homebrew:gldt-ideHkdBJxroTqE9XpqmM@gitlab.ozon.ru/alsedovy/de.git", branch: "master"
   license "MIT"
 
   deny_network_access!
