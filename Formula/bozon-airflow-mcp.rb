@@ -1,8 +1,8 @@
 class BozonAirflowMcp < Formula
   desc "MCP сервер для Airflow"
   homepage "https://gitlab.ozon.ru/alsedovy/bozon-airflow-mcp"
-  head "https://homebrew:gldt-kfgkoj4koEBRz2NE91yb@gitlab.ozon.ru/alsedovy/bozon-airflow-mcp.git", branch: "master"
   license "MIT"
+  head "https://homebrew:gldt-kfgkoj4koEBRz2NE91yb@gitlab.ozon.ru/alsedovy/bozon-airflow-mcp.git", branch: "master"
 
   deny_network_access!
 

@@ -1,8 +1,8 @@
 class De < Formula
   desc "Удобный набор инструментов для DE"
   homepage "https://gitlab.ozon.ru/alsedovy/de"
-  head "https://homebrew:gldt-ideHkdBJxroTqE9XpqmM@gitlab.ozon.ru/alsedovy/de.git", branch: "master"
   license "MIT"
+  head "https://homebrew:gldt-ideHkdBJxroTqE9XpqmM@gitlab.ozon.ru/alsedovy/de.git", branch: "master"
 
   deny_network_access!
 
