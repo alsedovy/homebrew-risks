@@ -4,9 +4,9 @@ class De < Formula
   license "MIT"
   head "https://homebrew:gldt-ideHkdBJxroTqE9XpqmM@gitlab.ozon.ru/alsedovy/de.git", branch: "master"
 
-  deny_network_access!
-
   depends_on "go" => :build
+
+  deny_network_access!
 
   def install
     system "go", "build", *std_go_args(ldflags: "-s -w -X main.version=#{version}")
