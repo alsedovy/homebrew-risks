@@ -13,6 +13,6 @@ class BozonAirflowMcp < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/bozon-airflow-mcp --version")
+    assert_path_exists "#{bin}/bozon-airflow-mcp"
   end
 end

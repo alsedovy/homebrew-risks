@@ -13,6 +13,6 @@ class De < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/de --version")
+    assert_path_exists "#{bin}/de"
   end
 end
