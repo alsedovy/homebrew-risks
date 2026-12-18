@@ -13,6 +13,6 @@ class BozonAirflowMcp < Formula
   end
 
   test do
-    assert_path_exists "#{bin}/bozon-airflow-mcp"
+    assert_path_exists bin/"bozon-airflow-mcp"
   end
 end

@@ -13,6 +13,6 @@ class De < Formula
   end
 
   test do
-    assert_path_exists "#{bin}/de"
+    assert_path_exists bin/"de"
   end
 end
